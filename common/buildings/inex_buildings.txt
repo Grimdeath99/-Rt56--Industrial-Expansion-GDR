@@ -3,7 +3,7 @@ buildings = {
 	industrial_expansion = {
 		base_cost = 2000
 		per_level_extra_cost = 500
-		icon_frame = 33
+		icon_frame = 35
 		value = 1
 		infrastructure_construction_effect = yes
 		show_modifier = yes
@@ -19,7 +19,7 @@ buildings = {
 	
 	resource_expansion_tungsten = {
 		base_cost = 6500
-		icon_frame = 34
+		icon_frame = 36
 		value = 1
 		infrastructure_construction_effect = yes
 		refinery = yes
@@ -36,7 +36,7 @@ buildings = {
 	
 	resource_expansion_chromium = {
 		base_cost = 8000
-		icon_frame = 35
+		icon_frame = 37
 		value = 1
 		infrastructure_construction_effect = yes
 		refinery = yes
