@@ -30,6 +30,27 @@ guiTypes = {
 		animation_time = 300
 		orientation = lower_left
 		size = { width=436 height=496 }
+
+		# Compatibility placeholders for newer engine lookups.
+		instantTextboxType = {
+			name = "energy_text"
+			position = { x = 0 y = 0 }
+			textureFile = ""
+			font = "hoi_16mbs"
+			text = ""
+			maxWidth = 1
+			maxHeight = 1
+			format = left
+		}
+
+		gridBoxType = {
+			name = "strategic_locations_grid"
+			position = { x = 0 y = 0 }
+			size = { width = 0 height = 0 }
+			format = "LOWER_LEFT"
+			slotsize = { width = 1 height = 1 }
+			max_slots_vertical = 1
+		}
 		
 		containerWindowType = {
 			name = "state_info_window"
@@ -74,6 +95,29 @@ guiTypes = {
 				maxHeight = 30
 				format = left
 				fixedsize = yes
+			}
+
+			iconType ={
+				name ="energy_consumption_bg"
+				spriteType = "GFX_victorypoint_stateview_bg"
+				position = { x = 403 y = 129 }
+			}
+
+			iconType = {
+				name = "energy_icon"
+				spriteType = "GFX_modifiers_energy"
+				position = { x = 418 y = 126 }
+			}
+
+			instantTextboxType = {
+				name = "energy_text"
+				position = { x = 398 y = 134 }
+				textureFile = ""
+				font = "hoi_16mbs"
+				text = ""
+				maxWidth = 30
+				maxHeight = 30
+				format = center
 			}
 			
 			gridBoxType = {
@@ -369,6 +413,15 @@ guiTypes = {
 			gridBoxType = {
 				name = "dynamic_modifiers_grid"
 				position = { x = -5 y = -32 }
+				size = { width = 0 height = 0 }
+				format = "LOWER_LEFT"
+				slotsize = { width = 33 height = 33 }
+				max_slots_vertical = 1
+			}
+
+			gridBoxType = {
+				name = "strategic_locations_grid"
+				position = { x = -5 y = 30 }
 				size = { width = 0 height = 0 }
 				format = "LOWER_LEFT"
 				slotsize = { width = 33 height = 33 }
